@@ -1,0 +1,41 @@
+# Build outputs
+out/
+out-*
+dist/
+build/
+*.exe
+*.dmg
+*.deb
+*.AppImage
+*.app/
+
+# Node modules
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+.agent/
+*.pid
+
+# Distribution artifacts
+/artifacts/
+VSCode-*
+
+# Large build directories
+/lrdene-source/out-*
+/lrdene-source/out/
+/lrdene-source/.build/
+
+# Cache
+.cache/
+.npm/
